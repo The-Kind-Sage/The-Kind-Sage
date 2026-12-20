@@ -47,6 +47,10 @@
   <a href="https://linkedin.com/in/royal-rohit-chand" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Rohit%20Chand-0A66C2?style=for-the-badge&labelColor=161b22&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc+" alt="LinkedIn"/></a>  <a href="https://instagram.com/the_kind_sage" target="_blank"><img src="https://img.shields.io/badge/Instagram-%40the__kind__sage-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161b22" alt="Instagram"/></a>  <a href="https://discord.com" target="_blank"><img src="https://img.shields.io/badge/Discord-moonlight__love-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161b22" alt="Discord"/></a>
 </p>
 
+<p align="center">
+  <a href="https://rohitchand.me" target="_blank"><img src="https://img.shields.io/badge/Portfolio-rohitchand.me-E2401C?style=for-the-badge&labelColor=161b22" alt="Rohit Chand portfolio: rohitchand.me"/></a>  <a href="https://huggingface.co/The-Kind-Sage" target="_blank"><img src="https://img.shields.io/badge/Hugging%20Face-The--Kind--Sage-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=161b22" alt="Hugging Face"/></a>  <a href="https://orcid.org/0009-0004-2778-2660" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0004--2778--2660-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=161b22" alt="ORCID iD"/></a>
+</p>
+
 </div>
 
 <br/>
@@ -57,6 +61,26 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20,26&height=3" width="100%" alt="Neon Divider"/>
 
 <br/><br/>
+
+## 👋 Hi, I'm Rohit Chand
+
+I'm an **AI researcher and computer science student** at **IIMS College (Taylor's University)** in **Kathmandu, Nepal**, specialising in artificial intelligence. I build machine learning and deep learning models that solve real problems in Nepal, from satellite imagery to food prices, and I teach coding part-time at Gyanodaya Secondary School.
+
+🌐 **Portfolio:** [rohitchand.me](https://rohitchand.me) · 🤗 **Models and demos:** [Hugging Face](https://huggingface.co/The-Kind-Sage) · 🆔 **ORCID:** [0009-0004-2778-2660](https://orcid.org/0009-0004-2778-2660)
+
+### 🛰️ Featured AI projects
+
+| Project | What it does | Try it |
+| --- | --- | --- |
+| **[COSMOEYE](https://github.com/The-Kind-Sage/COSMOEYE)** | Landslide detection from Sentinel-2 satellite imagery of Nepal with a U-Net in PyTorch. Runs fully offline, flags blocked roads and writes incident reports in English and Nepali. | [Live app](https://cosmoeye.streamlit.app/) · [Case study](https://rohitchand.me/work/cosmoeye/) |
+| **[VARUNASTRA](https://github.com/The-Kind-Sage/VARUNASTRA)** | Flood mapping from Sentinel-1 radar and Sentinel-2 imagery with a U-Net that keeps working under monsoon cloud (test water IoU 0.843). | [Live app](https://varunastra.streamlit.app/) · [Case study](https://rohitchand.me/work/varunastra/) |
+| **[NFPPUMLDL](https://github.com/The-Kind-Sage/NFPPUMLDL_BETA)** | Nepal food price forecasting with a Temporal Fusion Transformer on World Food Programme market data: three months ahead with an 80% prediction interval. | [Live app](https://nfppumldl.streamlit.app/) · [Case study](https://rohitchand.me/work/nepal-food-prices/) |
+
+### 📄 Published research
+
+**[Beyond AI Buzzwords: A Descriptive Content Analysis of AI Strategic Positioning in Indian Technology Firms](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7591038)** — co-authored with Prajwal Chand, SSRN, October 2026. A study of how 18 listed Indian technology firms back up their AI claims, with a screening framework Nepalese banks can use when choosing AI vendors.
+
+<br/>
 
 <!-- ========================================================================================= -->
 <!-- 6. COMPREHENSIVE SKILL & WEAPONRY ARSENAL (DARK-THEMED GLOW MATRIX)                      -->
