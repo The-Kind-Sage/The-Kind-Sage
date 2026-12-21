@@ -74,7 +74,7 @@ I'm an **AI researcher and computer science student** at **IIMS College (Taylor'
 | --- | --- | --- |
 | **[COSMOEYE](https://github.com/The-Kind-Sage/COSMOEYE)** | Landslide detection from Sentinel-2 satellite imagery of Nepal with a U-Net in PyTorch. Runs fully offline, flags blocked roads and writes incident reports in English and Nepali. | [Live app](https://cosmoeye.streamlit.app/) · [Case study](https://rohitchand.me/work/cosmoeye/) |
 | **[VARUNASTRA](https://github.com/The-Kind-Sage/VARUNASTRA)** | Flood mapping from Sentinel-1 radar and Sentinel-2 imagery with a U-Net that keeps working under monsoon cloud (test water IoU 0.843). | [Live app](https://varunastra.streamlit.app/) · [Case study](https://rohitchand.me/work/varunastra/) |
-| **[NFPPUMLDL](https://github.com/The-Kind-Sage/NFPPUMLDL)** | Nepal food price forecasting with a Temporal Fusion Transformer on World Food Programme market data: three months ahead with an 80% prediction interval. | [Live app](https://nfppumldl.streamlit.app/) · [Case study](https://rohitchand.me/work/nepal-food-prices/) |
+| **[NFPPUMLDL](https://github.com/The-Kind-Sage/NFPPUMLDL)** | Nepal food price forecasting with a Temporal Fusion Transformer on World Food Programme market data: three months ahead, each with a likely price range. | [Live app](https://nfppumldl.streamlit.app/) · [Case study](https://rohitchand.me/work/nepal-food-prices/) |
 
 ### 📄 Published research
 
